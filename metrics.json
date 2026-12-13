@@ -1,0 +1,23 @@
+{
+  "dataset": "ISOT (Fake.csv + True.csv) + WELFake (WELFake_Dataset.csv), combined",
+  "train_size": 50938,
+  "test_size": 12735,
+  "vocabulary_size": 216877,
+  "best_model": "Passive Aggressive Classifier",
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9388,
+      "precision": 0.9388,
+      "recall": 0.9388,
+      "f1": 0.9387
+    },
+    {
+      "model": "Passive Aggressive Classifier",
+      "accuracy": 0.9392,
+      "precision": 0.9392,
+      "recall": 0.9392,
+      "f1": 0.9392
+    }
+  ]
+}
